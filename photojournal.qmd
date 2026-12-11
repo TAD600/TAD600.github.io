@@ -452,6 +452,11 @@ body:has(#tahia-photojournal) main.content {
 <div class="tahia-photo-name">Meghalaya, India</div>
 </div>
 
+<div class="tahia-photo" data-image="images/pic5a.jpg" data-title="Meghalaya, India">
+<img src="images/pic5a.jpg" alt="Meghalaya, India">
+<div class="tahia-photo-name">Meghalaya, India</div>
+</div>
+
 
 <div class="tahia-photo" data-image="images/pic6.jpg" data-title="Meghalaya, India">
 <img src="images/pic6.jpg" alt="Meghalaya, India">
@@ -480,6 +485,16 @@ body:has(#tahia-photojournal) main.content {
 
 <div class="tahia-photo" data-image="images/pic6e.jpg" data-title="Meghalaya, India">
 <img src="images/pic6e.jpg" alt="Meghalaya, India">
+<div class="tahia-photo-name">Meghalaya, India</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic6f.jpg" data-title="Meghalaya, India">
+<img src="images/pic6f.jpg" alt="Meghalaya, India">
+<div class="tahia-photo-name">Meghalaya, India</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic6g.jpg" data-title="Meghalaya, India">
+<img src="images/pic6g.jpg" alt="Meghalaya, India">
 <div class="tahia-photo-name">Meghalaya, India</div>
 </div>
 
@@ -1340,6 +1355,22 @@ body:has(#tahia-photojournal) main.content {
 <div class="tahia-photo-name">Bali, Indonesia</div>
 </div>
 
+<div class="tahia-photo" data-image="images/pic112_1.jpg" data-title="Nusa Lembongan, Bali, Indonesia">
+<img src="images/pic112_1.jpg" alt="Nusa Lembongan, Bali, Indonesia">
+<div class="tahia-photo-name">Nusa Lembongan, Bali, Indonesia</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic112_2.jpg" data-title="Angel’s Billabong, Nusa Penida, Bali, Indonesia">
+<img src="images/pic112_2.jpg" alt="Angel’s Billabong, Nusa Penida, Bali, Indonesia">
+<div class="tahia-photo-name">Angel’s Billabong, Nusa Penida, Bali, Indonesia</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic112_3.jpg" data-title="Uluwatu Temple, Bali, Indonesia">
+<img src="images/pic112_3.jpg" alt="Uluwatu Temple, Bali, Indonesia">
+<div class="tahia-photo-name">Uluwatu Temple, Bali, Indonesia</div>
+</div>
+
+
 <div class="tahia-photo" data-image="images/pic112g.jpg" data-title="Bali, Indonesia">
 <img src="images/pic112g.jpg" alt="Bali, Indonesia">
 <div class="tahia-photo-name">Bali, Indonesia</div>
@@ -1377,7 +1408,22 @@ body:has(#tahia-photojournal) main.content {
 
 <div class="tahia-photo" data-image="images/pic116a.jpg" data-title="Penang, Malaysia">
 <img src="images/pic116a.jpg" alt="Penang, Malaysia">
-<div class="tahia-photo-name">Malaysia</div>
+<div class="tahia-photo-name">Penang, Malaysia</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic116_1.jpg" data-title="Batucave Temple, Malaysia">
+<img src="images/pic116_1.jpg" alt="Batucave Temple, Malaysia">
+<div class="tahia-photo-name">Batucave Temple, Malaysia</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic116_2.jpg" data-title="Aquaria KLCC, Malaysia">
+<img src="images/pic116_2.jpg" alt="Aquaria KLCC, Malaysia">
+<div class="tahia-photo-name">Aquaria KLCC, Malaysia</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic116_3.jpg" data-title="Genting Highlands, Malaysia">
+<img src="images/pic116_3.jpg" alt="Genting Highlands, Malaysia">
+<div class="tahia-photo-name">Genting Highlands, Malaysia</div>
 </div>
 
 <div class="tahia-photo" data-image="images/pic116.jpg" data-title="Armenian Street, Penang, Malaysia">
@@ -1430,6 +1476,16 @@ body:has(#tahia-photojournal) main.content {
 <div class="tahia-photo-name">Armenian Street, Penang, Malaysia</div>
 </div>
 
+<div class="tahia-photo" data-image="images/pic124a.jpg" data-title="Dhammikarama Burmese Temple, Penang, Malaysia">
+<img src="images/pic124a.jpg" alt="Dhammikarama Burmese Temple, Penang, Malaysia">
+<div class="tahia-photo-name">Dhammikarama Burmese Temple, Penang, Malaysia</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic124b.jpg" data-title="Penang, Malaysia">
+<img src="images/pic124b.jpg" alt="Penang, Malaysia">
+<div class="tahia-photo-name">Dhammikarama Burmese Temple,  Penang, Malaysia</div>
+</div>
+
 <div class="tahia-photo" data-image="images/pic125.jpg" data-title="Chinadanga Beel, Natore, Bangladesh">
 <img src="images/pic125.jpg" alt="Chinadanga Beel, Natore, Bangladesh">
 <div class="tahia-photo-name">Chinadanga Beel, Natore, Bangladesh</div>
@@ -1453,6 +1509,16 @@ body:has(#tahia-photojournal) main.content {
 <div class="tahia-photo" data-image="images/pic129.jpg" data-title="Chinadanga Beel, Natore, Bangladesh">
 <img src="images/pic129.jpg" alt="Chinadanga Beel, Natore, Bangladesh">
 <div class="tahia-photo-name">Chinadanga Beel, Natore, Bangladesh</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic129a.jpg" data-title="Shrine of Hazrat Shah Jalal (R), Sylhet, Bangladesh">
+<img src="images/pic129a.jpg" alt="Shrine of Hazrat Shah Jalal (R), Sylhet, Bangladesh">
+<div class="tahia-photo-name">Shrine of Hazrat Shah Jalal (R), Sylhet, Bangladesh</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic129b.jpg" data-title="Shrine of Hazrat Shah Paran (R), Sylhet, Bangladesh">
+<img src="images/pic129b.jpg" alt="Shrine of Hazrat Shah Paran (R), Sylhet, Bangladesh">
+<div class="tahia-photo-name">Shrine of Hazrat Shah Paran (R), Sylhet, Bangladesh</div>
 </div>
 
 <div class="tahia-photo" data-image="images/pic130.jpg" data-title="Chinadanga Beel, Natore, Bangladesh">
@@ -2205,6 +2271,11 @@ body:has(#tahia-photojournal) main.content {
 <div class="tahia-photo-name">Mirpur, Dhaka, Bangladesh</div>
 </div>
 
+<div class="tahia-photo" data-image="images/pic210a.jpg" data-title="Aftabnagar, Dhaka, Bangladesh">
+<img src="images/pic210a.jpg" alt = "Aftabnagar, Dhaka, Bangladesh">
+<div class="tahia-photo-name">Aftabnagar, Dhaka, Bangladesh</div>
+</div>
+
 <div class="tahia-photo" data-image="images/pic211.jpg" data-title="Cox's Bazar, Bangladesh">
 <img src="images/pic211.jpg" alt = "Cox's Bazar, Bangladesh">
 <div class="tahia-photo-name">Cox's Bazar, Bangladesh</div>
@@ -2213,6 +2284,16 @@ body:has(#tahia-photojournal) main.content {
 <div class="tahia-photo" data-image="images/pic212.jpg" data-title="Cox's Bazar, Bangladesh">
 <img src="images/pic212.jpg" alt = "Cox's Bazar, Bangladesh">
 <div class="tahia-photo-name">Cox's Bazar, Bangladesh</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic212_3.jpg" data-title="High Court Mazar, University of Dhaka">
+<img src="images/pic212_3.jpg" alt = "High Court Mazar, University of Dhaka">
+<div class="tahia-photo-name">High Court Mazar, University of Dhaka</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic212_4.jpg" data-title="High Court Mazar, University of Dhaka">
+<img src="images/pic212_4.jpg" alt = "High Court Mazar, University of Dhaka">
+<div class="tahia-photo-name">High Court Mazar, University of Dhaka</div>
 </div>
 
 <div class="tahia-photo" data-image="images/pic213.jpg" data-title="University of Dhaka">
