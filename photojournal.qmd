@@ -2205,6 +2205,76 @@ body:has(#tahia-photojournal) main.content {
 <div class="tahia-photo-name">Mirpur, Dhaka, Bangladesh</div>
 </div>
 
+<div class="tahia-photo" data-image="images/pic211.jpg" data-title="Cox's Bazar, Bangladesh">
+<img src="images/pic211.jpg" alt = "Cox's Bazar, Bangladesh">
+<div class="tahia-photo-name">Cox's Bazar, Bangladesh</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic212.jpg" data-title="Cox's Bazar, Bangladesh">
+<img src="images/pic212.jpg" alt = "Cox's Bazar, Bangladesh">
+<div class="tahia-photo-name">Cox's Bazar, Bangladesh</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic213.jpg" data-title="University of Dhaka">
+<img src="images/pic213.jpg" alt = "University of Dhaka">
+<div class="tahia-photo-name">University of Dhaka</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic214.jpg" data-title="University of Dhaka">
+<img src="images/pic214.jpg" alt = "University of Dhaka">
+<div class="tahia-photo-name">University of Dhaka</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic215.jpg" data-title="University of Dhaka">
+<img src="images/pic215.jpg" alt = "University of Dhaka">
+<div class="tahia-photo-name">University of Dhaka</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic216.jpg" data-title="University of Dhaka">
+<img src="images/pic216.jpg" alt = "University of Dhaka">
+<div class="tahia-photo-name">University of Dhaka</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic217.jpg" data-title="University of Dhaka">
+<img src="images/pic217.jpg" alt = "University of Dhaka">
+<div class="tahia-photo-name">University of Dhaka</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic218.jpg" data-title="Aroma Jui at Bag-e-Shah-Ali">
+<img src="images/pic218.jpg" alt = "Aroma Jui at Bag-e-Shah-Ali">
+<div class="tahia-photo-name">Aroma Jui at Bag-e-Shah-Ali</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic219.jpg" data-title="Bag-e-Shah-Ali">
+<img src="images/pic219.jpg" alt = "Bag-e-Shah-Ali">
+<div class="tahia-photo-name">Bag-e-Shah-Ali</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic220.jpg" data-title="Bag-e-Shah-Ali">
+<img src="images/pic220.jpg" alt = "Bag-e-Shah-Ali">
+<div class="tahia-photo-name">Bag-e-Shah-Ali</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic221.jpg" data-title="Rowja-e-Shah-Ali">
+<img src="images/pic221.jpg" alt = "Rowja-e-Shah-Ali">
+<div class="tahia-photo-name">Rowja-e-Shah-Ali</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic222.jpg" data-title="Mirpur, Dhaka, Bangladesh">
+<img src="images/pic222.jpg" alt = "Mirpur, Dhaka, Bangladesh">
+<div class="tahia-photo-name">Mirpur, Dhaka, Bangladesh</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic223.jpg" data-title="Mirpur, Dhaka, Bangladesh">
+<img src="images/pic223.jpg" alt = "Mirpur, Dhaka, Bangladesh">
+<div class="tahia-photo-name">Mirpur, Dhaka, Bangladesh</div>
+</div>
+
+<div class="tahia-photo" data-image="images/pic224.jpg" data-title="Mirpur, Dhaka, Bangladesh">
+<img src="images/pic224.jpg" alt = "Mirpur, Dhaka, Bangladesh">
+<div class="tahia-photo-name">Mirpur, Dhaka, Bangladesh</div>
+</div>
+
 </div>
 
 </div>
